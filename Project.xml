@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="HVAC_Monitor" lvgl_version="9.6.0">
+    <targets>
+        <target name="waveshare_7inch">
+            <display width="1024" height="600"/>
+        </target>
+    </targets>
+</project>
